@@ -1,0 +1,33 @@
+{
+  "title": "etcd Snapshot Backup and Disaster Recovery POC",
+  "description": "Configure automated etcd snapshot backups, simulate cluster data loss, and execute a full point-in-time etcd restore.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "setup.sh"
+    },
+    "steps": [
+      {
+        "title": "Configure Automated etcd Snapshot Backups",
+        "text": "step1.md",
+        "verify": "step1-verify.sh"
+      },
+      {
+        "title": "Create POC Workload, Take Snapshot, and Simulate Data Loss",
+        "text": "step2.md",
+        "verify": "step2-verify.sh"
+      },
+      {
+        "title": "Restore Cluster State from etcd Snapshot",
+        "text": "step3.md",
+        "verify": "step3-verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
