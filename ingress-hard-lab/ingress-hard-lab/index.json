@@ -1,0 +1,38 @@
+{
+  "title": "Hard Kubernetes Ingress: Troubleshooting, Path Rewriting & TLS",
+  "description": "Manually troubleshoot broken Ingress routing, configure regex path rewrites, terminate TLS with custom certificates, and tune NGINX controller limits.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "setup.sh"
+    },
+    "steps": [
+      {
+        "title": "Diagnose and Fix Broken IngressClass and Service Endpoints",
+        "text": "step1.md",
+        "verify": "step1-verify.sh"
+      },
+      {
+        "title": "Configure Regex Path Rewriting for Subpath Routing",
+        "text": "step2.md",
+        "verify": "step2-verify.sh"
+      },
+      {
+        "title": "Deploy Admin Service and Configure TLS Termination",
+        "text": "step3.md",
+        "verify": "step3-verify.sh"
+      },
+      {
+        "title": "Harden Ingress Timeouts, Body Limits, and Inspect nginx.conf",
+        "text": "step4.md",
+        "verify": "step4-verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
