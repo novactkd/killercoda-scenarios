@@ -1,0 +1,38 @@
+{
+  "title": "Hard Kubernetes Troubleshooting: Node Recovery, Static Pods, RBAC & Probes",
+  "description": "CKA/CKAD exam-style manual troubleshooting scenario covering NotReady node kubelet recovery, broken kube-scheduler static pod manifests, RBAC ServiceAccount permissions, and Secret/ReadinessProbe workload failures.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "setup.sh"
+    },
+    "steps": [
+      {
+        "title": "Recover a NotReady Control-Plane Node (Kubelet Service & Config)",
+        "text": "step1.md",
+        "verify": "step1-verify.sh"
+      },
+      {
+        "title": "Diagnose and Repair a Broken Static Pod (kube-scheduler)",
+        "text": "step2.md",
+        "verify": "step2-verify.sh"
+      },
+      {
+        "title": "Fix Broken RBAC Role and RoleBinding Permissions",
+        "text": "step3.md",
+        "verify": "step3-verify.sh"
+      },
+      {
+        "title": "Resolve Secret Key Mismatch and ReadinessProbe Endpoint Failures",
+        "text": "step4.md",
+        "verify": "step4-verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
