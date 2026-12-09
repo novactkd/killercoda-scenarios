@@ -1,0 +1,38 @@
+{
+  "title": "Hard Kubernetes Networking: CoreDNS, Services & Zero-Trust NetworkPolicies",
+  "description": "CKA/CKAD exam-style manual troubleshooting lab covering broken CoreDNS configuration, Service/NodePort routing faults, and strict Ingress/Egress NetworkPolicy microsegmentation.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "setup.sh"
+    },
+    "steps": [
+      {
+        "title": "Diagnose and Repair Cluster DNS (CoreDNS)",
+        "text": "step1.md",
+        "verify": "step1-verify.sh"
+      },
+      {
+        "title": "Fix Broken ClusterIP Services, TargetPorts, and NodePort Exposure",
+        "text": "step2.md",
+        "verify": "step2-verify.sh"
+      },
+      {
+        "title": "Enforce Zero-Trust Microsegmentation with Ingress & Egress NetworkPolicies",
+        "text": "step3.md",
+        "verify": "step3-verify.sh"
+      },
+      {
+        "title": "Configure Cross-Namespace NetworkPolicy Rules (AND vs OR Selectors)",
+        "text": "step4.md",
+        "verify": "step4-verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}
